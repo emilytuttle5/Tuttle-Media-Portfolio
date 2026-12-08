@@ -602,3 +602,8 @@
 @media (max-width: 760px) {
   .hosting-page .sidelines-clip h2 { font-size: clamp(1.5rem, 5vw, 2.1rem); }
 }
+
+/* Lift dark broadcast footage and its poster without changing the source files. */
+.hosting-page .sidelines-clip video {
+  filter: brightness(1.16) contrast(0.96);
+}
