@@ -579,3 +579,15 @@
     aspect-ratio: 1649 / 928;
   }
 }
+
+
+/* Separate individual reports while keeping them in the same editorial collection. */
+.sidelines-desk .sidelines-clip + .sidelines-clip {
+  border-top: 1px solid var(--line);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+.sidelines-desk .sidelines-clip video {
+  height: auto;
+  justify-self: center;
+}
