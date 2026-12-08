@@ -108,3 +108,27 @@
   letter-spacing: -.025em;
   line-height: 1;
 }
+
+/* Compact homepage feature heading, with a single-line title. */
+#story-desk { padding-top: 2rem; padding-bottom: 3rem; }
+#story-desk .section-heading {
+  grid-template-columns: minmax(0, .7fr) minmax(0, 2.6fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  padding-bottom: 1rem;
+}
+#story-desk .section-heading h2 {
+  font-size: clamp(2.5rem, 4.6vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+  line-height: 1;
+}
+#story-desk .section-heading .kicker { margin: 0; }
+@media (max-width: 760px) {
+  #story-desk { padding-top: 1.5rem; padding-bottom: 2rem; }
+  #story-desk .section-heading h2 {
+    font-size: clamp(1.65rem, 7.5vw, 3.5rem);
+    margin: .6rem 0;
+  }
+}
