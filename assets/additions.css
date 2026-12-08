@@ -591,3 +591,14 @@
   height: auto;
   justify-self: center;
 }
+
+/* Improve readability of sideline matchup titles. */
+.hosting-page .sidelines-clip h2 {
+  font-weight: 600;
+  letter-spacing: -.015em;
+  line-height: 1.08;
+  font-size: clamp(1.8rem, 3.2vw, 3rem);
+}
+@media (max-width: 760px) {
+  .hosting-page .sidelines-clip h2 { font-size: clamp(1.5rem, 5vw, 2.1rem); }
+}
