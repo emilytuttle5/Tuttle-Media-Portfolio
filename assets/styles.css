@@ -57,3 +57,33 @@
 @media (max-width: 760px) {
   .story-desk { padding-top: 2.5rem; }
 }
+
+
+/* Keep the opening cover within the desktop viewport and crop excess arena ceiling. */
+@media (min-width: 761px) {
+  .issue-cover {
+    height: calc(100svh - 73px);
+    min-height: 540px;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .issue-cover .cover-deck { padding: 2rem 5vw; min-height: 0; }
+  .issue-cover .cover-deck h1 { font-size: clamp(4rem, min(11vw, 23vh), 10rem); }
+  .issue-cover .cover-image { min-height: 0; }
+  .issue-cover .cover-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 72%;
+  }
+}
+@media (max-width: 760px) {
+  .issue-cover .cover-image { height: clamp(320px, 65svh, 520px); min-height: 0; }
+  .issue-cover .cover-image img {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: center 72%;
+  }
+}
