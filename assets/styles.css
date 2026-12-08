@@ -87,3 +87,24 @@
     object-position: center 72%;
   }
 }
+
+
+/* Refine editorial headings for readability without losing the magazine identity. */
+.about-hero h1 {
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: .95;
+  font-size: clamp(4rem, 8vw, 9rem);
+}
+.section-heading h2,
+.from-the-field h2,
+.project-title h1 {
+  font-weight: 700;
+  letter-spacing: -.035em;
+  line-height: .95;
+}
+.feature-copy h3 {
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1;
+}
