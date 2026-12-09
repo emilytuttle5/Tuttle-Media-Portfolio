@@ -704,3 +704,24 @@
 
 /* Ensure the hosting photo caption is legible against its cream label. */
 .hosting-page .hosting-stage-photo figcaption { color: var(--ink); background: var(--paper); }
+
+/* Keep the award-winning Cedars feature prominent but compact. */
+.sundays-page .sidelining-hero .project-title { padding: 1.5rem 5vw; }
+.sundays-page .sidelining-hero h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); margin: .4rem 0 .8rem; }
+.sundays-page .sidelining-hero figure { padding: 1rem; }
+.sundays-page .sidelining-hero figure img { max-height: 210px; }
+.sundays-page .sidelining-story { grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: 3vw; padding: 2rem 5vw; }
+.sundays-page .sidelining-story figure { background: transparent; max-width: 380px; width: 100%; justify-self: center; }
+.sundays-page .sidelining-story figure img { max-height: 260px; width: 100%; height: auto; object-fit: contain; }
+.sundays-page .sidelining-story figcaption { position: static; background: transparent; color: var(--ink); padding: .5rem 0 0; text-align: center; }
+.sundays-page .sidelining-copy > p:not(.kicker) { font-size: 1rem; line-height: 1.5; }
+.sundays-page .award-note { margin: 1rem 0; padding-top: .8rem; }
+.sundays-page .award-note h2 { font: 600 clamp(1.6rem, 2.5vw, 2.5rem)/1.05 var(--sans); letter-spacing: -.02em; }
+.sundays-page .cedars-collection { padding-top: 3rem; }
+.sundays-page .cedars-collection .collection-heading { margin-bottom: 1.75rem; }
+@media(max-width:760px) {
+ .sundays-page .sidelining-hero .project-title { padding: 1.5rem 1.25rem 0; }
+ .sundays-page .sidelining-story { grid-template-columns: 1fr; gap: 1.25rem; padding: 1.75rem 1.25rem; }
+ .sundays-page .sidelining-story figure { max-width: 300px; }
+ .sundays-page .cedars-collection { padding-top: 2rem; }
+}
