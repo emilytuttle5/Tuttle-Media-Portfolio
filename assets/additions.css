@@ -661,3 +661,32 @@
  .football-notebook-grid article { padding:1rem 0; }
  .football-notebook-grid article + article { border-left:0; border-top:1px solid var(--line); padding:1rem 0 0; }
 }
+
+/* Keep the Peaches Night case study concise, without removing any content. */
+.rivets-page .project-opening { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 5vw; }
+.rivets-page .project-opening .project-title { padding: 0; }
+.rivets-page .project-opening h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); margin: .4rem 0 .8rem; }
+.rivets-page .project-opening figure { padding: 0; }
+.rivets-page .project-opening figure img { max-height: 220px; }
+.rivets-page .project-route { padding: .65rem 5vw; }
+.rivets-page .project-route div { font-size: 1rem; gap: .5rem; }
+.rivets-page .case-spread { padding: 2rem 5vw; grid-template-columns: minmax(0, 1.3fr) minmax(0, .75fr) minmax(0, 1fr); gap: 2.5vw; align-items: center; }
+.rivets-page .case-intro > p:last-child { font-size: 1rem; line-height: 1.5; margin-bottom: 0; }
+.rivets-page .writing-photo { background: transparent; }
+.rivets-page .writing-photo img { max-height: 210px; }
+.rivets-page .writing-photo figcaption { position: static; background: transparent; color: var(--ink); padding: .5rem 0 0; }
+.rivets-page .case-pull { font-size: clamp(1.4rem, 2.4vw, 2.4rem); font-weight: 600; line-height: 1.12; letter-spacing: -.02em; }
+.rivets-page .story-link { padding: 1rem 5vw; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.rivets-page .story-link .kicker { margin: 0; }
+.rivets-page .story-link a { font-size: clamp(1.4rem, 2.5vw, 2.3rem); margin: 0; }
+.rivets-page .rivets-collection { padding-top: 3rem; }
+.rivets-page .rivets-collection .collection-heading { margin-bottom: 1.75rem; }
+.rivets-page .rivets-collection .collection-heading h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+@media (max-width: 760px) {
+  .rivets-page .project-opening { grid-template-columns: 1fr; padding: 1.5rem 1.25rem; gap: 1rem; }
+  .rivets-page .project-route { padding: .8rem 1.25rem; gap: .5rem; }
+  .rivets-page .case-spread { grid-template-columns: 1fr; padding: 1.75rem 1.25rem; gap: 1.25rem; }
+  .rivets-page .writing-photo { max-width: 300px; }
+  .rivets-page .story-link { padding: 1rem 1.25rem; }
+  .rivets-page .rivets-collection { padding-top: 2rem; }
+}
