@@ -629,3 +629,16 @@
   .sundays-page .sidelining-hero .project-title { padding: 2rem 1.25rem 0; }
   .sundays-page .sidelining-hero figure { padding: 1rem 1.25rem 2rem; }
 }
+
+/* Match the Rivets opening to the compact Cedars editorial hierarchy. */
+.rivets-page .project-opening { min-height: 0; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: center; }
+.rivets-page .project-opening .project-title { padding: 2.5rem 5vw; }
+.rivets-page .project-opening h2 { margin: .5rem 0 1.25rem; font: 600 clamp(2.4rem, 4.4vw, 4.6rem)/1.02 var(--sans); letter-spacing: -.025em; }
+.rivets-page .project-opening figure { padding: 1.5rem; display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+.rivets-page .project-opening figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: 280px; object-fit: contain; }
+.rivets-page .project-opening figcaption { position: static; padding: 0; background: transparent; color: var(--ink); }
+@media (max-width: 760px) {
+  .rivets-page .project-opening { grid-template-columns: 1fr; }
+  .rivets-page .project-opening .project-title { padding: 2rem 1.25rem 0; }
+  .rivets-page .project-opening figure { padding: 1rem 1.25rem 2rem; }
+}
