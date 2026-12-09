@@ -725,3 +725,12 @@
  .sundays-page .sidelining-story figure { max-width: 300px; }
  .sundays-page .cedars-collection { padding-top: 2rem; }
 }
+
+/* Compact editorial leadership feature on the Cedars page. */
+.cedars-magazine { display:grid; grid-template-columns:minmax(0, .7fr) minmax(0, 1.3fr); align-items:center; gap:clamp(1.5rem,4vw,4rem); padding:2rem 5vw; background:#e0d7c5; color:var(--ink); }
+.cedars-magazine figure { margin:0; width:100%; max-width:300px; justify-self:center; }
+.cedars-magazine img { display:block; width:100%; height:auto; max-height:330px; object-fit:contain; }
+.cedars-magazine figcaption { position:static; background:transparent; color:var(--ink); padding:.6rem 0 0; text-align:center; }
+.cedars-magazine h2 { margin:.5rem 0 1rem; font:600 clamp(2.5rem,4.5vw,4.5rem)/1 var(--sans); letter-spacing:-.025em; }
+.cedars-magazine div > p:last-child { max-width:42rem; margin:0; line-height:1.55; }
+@media(max-width:760px) { .cedars-magazine { grid-template-columns:1fr; padding:1.75rem 1.25rem; gap:1.25rem; } .cedars-magazine figure { max-width:230px; } }
