@@ -701,3 +701,6 @@
     object-fit: contain;
   }
 }
+
+/* Ensure the hosting photo caption is legible against its cream label. */
+.hosting-page .hosting-stage-photo figcaption { color: var(--ink); background: var(--paper); }
