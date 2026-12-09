@@ -642,3 +642,22 @@
   .rivets-page .project-opening .project-title { padding: 2rem 1.25rem 0; }
   .rivets-page .project-opening figure { padding: 1rem 1.25rem 2rem; }
 }
+
+/* Compact local newspaper notebook on the homepage. */
+.football-notebook { padding: 2rem 5vw 2.25rem; background: #e0d7c5; color: var(--ink); }
+.football-notebook-heading { display:flex; flex-wrap:wrap; align-items:baseline; gap:.5rem 1.5rem; padding-bottom:.85rem; border-bottom:1px solid var(--line); }
+.football-notebook-heading .kicker { margin:0; }
+.football-notebook-heading h2 { margin:0; font:600 clamp(2rem,3.5vw,3.2rem)/1 var(--sans); letter-spacing:-.025em; }
+.football-notebook-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; }
+.football-notebook-grid article { padding:1rem 1.5rem 0 0; }
+.football-notebook-grid article + article { border-left:1px solid var(--line); padding-left:1.5rem; padding-right:0; }
+.football-notebook-grid .kicker { margin:0 0 .45rem; }
+.football-notebook-grid h3 { margin:0; font:600 clamp(1.3rem,2vw,1.85rem)/1.15 var(--sans); letter-spacing:0; }
+.football-notebook-grid a { color:inherit; text-decoration:none; }
+.football-notebook-grid a:hover, .football-notebook-grid a:focus-visible { text-decoration:underline; }
+@media(max-width:760px) {
+ .football-notebook { padding:1.5rem 1.25rem; }
+ .football-notebook-grid { grid-template-columns:1fr; }
+ .football-notebook-grid article { padding:1rem 0; }
+ .football-notebook-grid article + article { border-left:0; border-top:1px solid var(--line); padding:1rem 0 0; }
+}
