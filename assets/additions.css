@@ -690,3 +690,14 @@
   .rivets-page .story-link { padding: 1rem 1.25rem; }
   .rivets-page .rivets-collection { padding-top: 2rem; }
 }
+
+/* Enlarge the Rivets interview photo within the existing feature column. */
+@media (min-width: 761px) {
+  .rivets-page .project-opening figure img {
+    width: auto;
+    max-width: 100%;
+    max-height: 300px;
+    height: auto;
+    object-fit: contain;
+  }
+}
