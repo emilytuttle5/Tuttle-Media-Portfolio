@@ -734,3 +734,6 @@
 .cedars-magazine h2 { margin:.5rem 0 1rem; font:600 clamp(2.5rem,4.5vw,4.5rem)/1 var(--sans); letter-spacing:-.025em; }
 .cedars-magazine div > p:last-child { max-width:42rem; margin:0; line-height:1.55; }
 @media(max-width:760px) { .cedars-magazine { grid-template-columns:1fr; padding:1.75rem 1.25rem; gap:1.25rem; } .cedars-magazine figure { max-width:230px; } }
+
+/* Lift the Thomas More preview and playback slightly more than the other clip. */
+.hosting-page .sidelines-clip video[poster="assets/images/sideline-dec15.jpg"] { filter: brightness(1.25) contrast(0.96); }
